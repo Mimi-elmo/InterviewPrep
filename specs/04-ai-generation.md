@@ -324,7 +324,19 @@ GROQ_API_KEY=
 ## Agent Output — What Was Generated
 > *(Fill this in after the agent runs)*
 
+- Created `app/Services/GroqService.php` with `generateInterviewQuestions(Concept $concept)` method
+- Implemented `GeneratedQuestionController::store()` and `destroy()` methods
+- Added `'groq' => ['key' => env('GROQ_API_KEY')]` to `config/services.php`
+- Verified AI section already exists in `resources/views/concepts/show.blade.php`
+- Verified `ConceptController::show()` already eager loads `generatedQuestions`
+
 ---
 
 ## What I Changed Manually
 > *(Fill this in after the agent runs — what you edited and why)*
+
+- Added Groq configuration to `config/services.php` (AI-3)
+- Created `app/Services/GroqService.php` from scratch (AI-4)
+- Implemented `GeneratedQuestionController` methods that were empty stubs (AI-5)
+- Verified routes were already registered in `web.php` (AI-6)
+- Verified blade view and controller relationship loading (AI-7)
