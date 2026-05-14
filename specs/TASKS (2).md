@@ -47,7 +47,7 @@
 
 ---
 
-### SETUP-1 — Create GitHub repository and commit AGENTS.md as first commit
+- [ ] ### SETUP-1 — Create GitHub repository and commit AGENTS.md as first commit
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** Nothing — this is the very first action
@@ -61,7 +61,7 @@
 
 ---
 
-### SETUP-2 — Create and share Jira board with all user stories as tickets
+- [ ] ### SETUP-2 — Create and share Jira board with all user stories as tickets
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 30 min
 - 🔗 **Depends on:** Nothing
@@ -74,7 +74,7 @@
 
 ---
 
-### SETUP-3 — Install Laravel 13 and configure .env
+- [ ] ### SETUP-3 — Install Laravel 13 and configure .env
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 20 min
 - 🔗 **Depends on:** SETUP-1
@@ -97,7 +97,7 @@
 
 ---
 
-### SETUP-4 — Install Laravel Breeze and build assets
+- [ ] ### SETUP-4 — Install Laravel Breeze and build assets
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** SETUP-3
@@ -111,7 +111,7 @@
 
 ---
 
-### SETUP-5 — Install Laravel Debugbar (dev only)
+- [ ] ### SETUP-5 — Install Laravel Debugbar (dev only)
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 10 min
 - 🔗 **Depends on:** SETUP-3
@@ -123,7 +123,7 @@
 
 ---
 
-### SETUP-6 — Create all 4 models with migrations
+- [ ] ### SETUP-6 — Create all 4 models with migrations
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 40 min
 - 🔗 **Depends on:** SETUP-3
@@ -144,7 +144,7 @@
 
 ---
 
-### SETUP-7 — Create base layout and flash messages partial
+- [ x] ### SETUP-7 — Create base layout and flash messages partial
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 20 min
 - 🔗 **Depends on:** SETUP-4
@@ -155,7 +155,7 @@
 
 ---
 
-### SETUP-8 — Create all feature branches on GitHub
+- [ ] ### SETUP-8 — Create all feature branches on GitHub
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 10 min
 - 🔗 **Depends on:** SETUP-1
@@ -172,7 +172,7 @@
 
 ---
 
-### SETUP-9 — Draw and get MCD + MLD validated by trainer
+- [ ] ### SETUP-9 — Draw and get MCD + MLD validated by trainer
 - 🔴 **Priority:** Critical — NO CODE before this is validated
 - ⏱ **Estimate:** 30 min to draw, then await validation
 - 🔗 **Depends on:** Nothing — can be done in parallel with repo setup
@@ -192,7 +192,7 @@
 
 ---
 
-### AUTH-1 — Add User → hasMany → Domain relationship to User model
+- [ ] ### AUTH-1 — Add User → hasMany → Domain relationship to User model
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 10 min
 - 🔗 **Depends on:** SETUP-6
@@ -200,7 +200,7 @@
 
 ---
 
-### AUTH-2 — Create DashboardController with index() method
+- [ ] ### AUTH-2 — Create DashboardController with index() method
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 10 min
 - 🔗 **Depends on:** AUTH-1
@@ -209,7 +209,7 @@
 
 ---
 
-### AUTH-3 — Set up full auth middleware route group in web.php
+- [ ] ### AUTH-3 — Set up full auth middleware route group in web.php
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 20 min
 - 🔗 **Depends on:** AUTH-2
@@ -218,7 +218,7 @@
 
 ---
 
-### AUTH-4 — Build nav bar with user name and logout button
+- [ ] ### AUTH-4 — Build nav bar with user name and logout button
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 20 min
 - 🔗 **Depends on:** AUTH-3, SETUP-7
@@ -227,7 +227,7 @@
 
 ---
 
-### AUTH-5 — Test full auth flow end to end
+- [ ] ### AUTH-5 — Test full auth flow end to end
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** AUTH-4
@@ -246,7 +246,7 @@
 
 ---
 
-### DOM-1 — Fill Domain model ($fillable, relationships)
+- [ ] ### DOM-1 — Fill Domain model ($fillable, relationships)
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** SETUP-6, AUTH-1
@@ -255,7 +255,7 @@
 
 ---
 
-### DOM-2 — Generate DomainController (resourceful)
+- [ ] ### DOM-2 — Generate DomainController (resourceful)
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 10 min
 - 🔗 **Depends on:** DOM-1
@@ -264,7 +264,7 @@
 
 ---
 
-### DOM-3 — Create StoreDomainRequest and UpdateDomainRequest
+- [ ] ### DOM-3 — Create StoreDomainRequest and UpdateDomainRequest
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** DOM-2
@@ -278,7 +278,7 @@
 
 ---
 
-### DOM-4 — Implement index() with N+1-safe eager loading
+- [ ] ### DOM-4 — Implement index() with N+1-safe eager loading
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 20 min
 - 🔗 **Depends on:** DOM-3
@@ -287,7 +287,7 @@
 
 ---
 
-### DOM-5 — Implement store(), edit(), update(), destroy() with ownership checks
+- [ ] ### DOM-5 — Implement store(), edit(), update(), destroy() with ownership checks
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 40 min
 - 🔗 **Depends on:** DOM-4
@@ -297,7 +297,7 @@
 
 ---
 
-### DOM-6 — Build all 3 Blade views (index, create, edit)
+- [ ] ### DOM-6 — Build all 3 Blade views (index, create, edit)
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 45 min
 - 🔗 **Depends on:** DOM-5
@@ -309,7 +309,7 @@
 
 ---
 
-### DOM-7 — Verify zero N+1 on domains index with Debugbar
+- [ ] ### DOM-7 — Verify zero N+1 on domains index with Debugbar
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** DOM-6
@@ -318,7 +318,7 @@
 
 ---
 
-### DOM-8 — Write specs/02-domains-crud.md — fill Agent Output + What I Changed Manually
+- [ ] ### DOM-8 — Write specs/02-domains-crud.md — fill Agent Output + What I Changed Manually
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** DOM-7
@@ -337,7 +337,7 @@
 
 ---
 
-### CON-1 — Fill Concept model ($fillable, SoftDeletes, relationships, accessors, scopeFilter)
+- [ ] ### CON-1 — Fill Concept model ($fillable, SoftDeletes, relationships, accessors, scopeFilter)
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 30 min
 - 🔗 **Depends on:** SETUP-6
@@ -348,7 +348,7 @@
 
 ---
 
-### CON-2 — Generate ConceptController (resourceful) + register all routes
+- [ ] ### CON-2 — Generate ConceptController (resourceful) + register all routes
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 20 min
 - 🔗 **Depends on:** CON-1
@@ -360,7 +360,7 @@
 
 ---
 
-### CON-3 — Create StoreConceptRequest and UpdateConceptRequest
+- [ ] ### CON-3 — Create StoreConceptRequest and UpdateConceptRequest
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** CON-2
@@ -370,7 +370,7 @@
 
 ---
 
-### CON-4 — Implement index() with filter + N+1-safe eager loading
+- [ ] ### CON-4 — Implement index() with filter + N+1-safe eager loading
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 25 min
 - 🔗 **Depends on:** CON-3
@@ -380,7 +380,7 @@
 
 ---
 
-### CON-5 — Implement store() — force status = to_review on creation
+- [ ] ### CON-5 — Implement store() — force status = to_review on creation
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** CON-4
@@ -389,7 +389,7 @@
 
 ---
 
-### CON-6 — Implement show() with eager loaded generatedQuestions
+- [ ] ### CON-6 — Implement show() with eager loaded generatedQuestions
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** CON-5
@@ -398,7 +398,7 @@
 
 ---
 
-### CON-7 — Implement edit(), update(), destroy() (soft delete) with ownership checks
+- [ ] ### CON-7 — Implement edit(), update(), destroy() (soft delete) with ownership checks
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 30 min
 - 🔗 **Depends on:** CON-6
@@ -408,7 +408,7 @@
 
 ---
 
-### CON-8 — Implement updateStatus() — quick status change from list
+- [ ] ### CON-8 — Implement updateStatus() — quick status change from list
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 20 min
 - 🔗 **Depends on:** CON-7
@@ -418,7 +418,7 @@
 
 ---
 
-### CON-9 — Implement archived() and restore()
+- [ ] ### CON-9 — Implement archived() and restore()
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 25 min
 - 🔗 **Depends on:** CON-7
@@ -428,7 +428,7 @@
 
 ---
 
-### CON-10 — Build all Blade views (index, create, edit, show, archived)
+- [ ] ### CON-10 — Build all Blade views (index, create, edit, show, archived)
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 60 min
 - 🔗 **Depends on:** CON-9
@@ -442,7 +442,7 @@
 
 ---
 
-### CON-11 — Verify zero N+1 on all concept pages with Debugbar
+- [ ] ### CON-11 — Verify zero N+1 on all concept pages with Debugbar
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 20 min
 - 🔗 **Depends on:** CON-10
@@ -452,7 +452,7 @@
 
 ---
 
-### CON-12 — Write specs/03-concepts-crud.md — fill Agent Output + What I Changed Manually
+- [ ] ### CON-12 — Write specs/03-concepts-crud.md — fill Agent Output + What I Changed Manually
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** CON-11
@@ -470,7 +470,7 @@
 
 ---
 
-### AI-1 — Fill GeneratedQuestion model ($fillable, $casts, relationship)
+- [ ] ### AI-1 — Fill GeneratedQuestion model ($fillable, $casts, relationship)
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** SETUP-6
@@ -481,7 +481,7 @@
 
 ---
 
-### AI-2 — Add Concept → hasMany → GeneratedQuestion relationship
+- [ ] ### AI-2 — Add Concept → hasMany → GeneratedQuestion relationship
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 10 min
 - 🔗 **Depends on:** AI-1, CON-1
@@ -490,7 +490,7 @@
 
 ---
 
-### AI-3 — Add GROQ_API_KEY to .env and config/services.php
+- [ ] ### AI-3 — Add GROQ_API_KEY to .env and config/services.php
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 10 min
 - 🔗 **Depends on:** SETUP-3
@@ -504,7 +504,7 @@
 
 ---
 
-### AI-4 — Create GroqService with generateInterviewQuestions() method
+- [ ] ### AI-4 — Create GroqService with generateInterviewQuestions() method
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 45 min
 - 🔗 **Depends on:** AI-1, AI-3
@@ -521,7 +521,7 @@
 
 ---
 
-### AI-5 — Create GeneratedQuestionController with store() and destroy()
+- [ ] ### AI-5 — Create GeneratedQuestionController with store() and destroy()
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 20 min
 - 🔗 **Depends on:** AI-4
@@ -532,7 +532,7 @@
 
 ---
 
-### AI-6 — Register AI routes in web.php
+- [ ] ### AI-6 — Register AI routes in web.php
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 10 min
 - 🔗 **Depends on:** AI-5
@@ -542,7 +542,7 @@
 
 ---
 
-### AI-7 — Update concepts/show.blade.php with AI generation section
+- [ ] ### AI-7 — Update concepts/show.blade.php with AI generation section
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 30 min
 - 🔗 **Depends on:** AI-6, CON-10
@@ -555,7 +555,7 @@
 
 ---
 
-### AI-8 — Test all error scenarios for the Groq API
+- [ ] ### AI-8 — Test all error scenarios for the Groq API
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 30 min
 - 🔗 **Depends on:** AI-7
@@ -566,7 +566,7 @@
 
 ---
 
-### AI-9 — Write specs/04-ai-generation.md — fill Agent Output + What I Changed Manually
+- [ ] ### AI-9 — Write specs/04-ai-generation.md — fill Agent Output + What I Changed Manually
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** AI-8
@@ -584,7 +584,7 @@
 
 ---
 
-### BON-1 — Build DashboardController with all progression stats
+- [ ] ### BON-1 — Build DashboardController with all progression stats
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 45 min
 - 🔗 **Depends on:** P2, P3, P4 all complete
@@ -595,7 +595,7 @@
 
 ---
 
-### BON-2 — Build dashboard.blade.php with stats, progress bars, and domain list
+- [ ] ### BON-2 — Build dashboard.blade.php with stats, progress bars, and domain list
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 45 min
 - 🔗 **Depends on:** BON-1
@@ -608,7 +608,7 @@
 
 ---
 
-### BON-3 — Verify the combined filter (status + difficulty) works on concepts list
+- [ ] ### BON-3 — Verify the combined filter (status + difficulty) works on concepts list
 - 🟢 **Priority:** Low
 - ⏱ **Estimate:** 20 min
 - 🔗 **Depends on:** CON-4
@@ -618,7 +618,7 @@
 
 ---
 
-### BON-4 — Write specs/05-dashboard-bonus.md — fill Agent Output + What I Changed Manually
+- [ ] ### BON-4 — Write specs/05-dashboard-bonus.md — fill Agent Output + What I Changed Manually
 - 🟠 **Priority:** High
 - ⏱ **Estimate:** 15 min
 - 🔗 **Depends on:** BON-2
@@ -634,7 +634,7 @@
 
 ---
 
-### DEL-1 — Write README.md
+- [ ] ### DEL-1 — Write README.md
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 30 min
 - 🔗 **Depends on:** All features working
@@ -649,7 +649,7 @@
 
 ---
 
-### DEL-2 — Final Git audit — minimum 15 commits with correct format
+- [ ] ### DEL-2 — Final Git audit — minimum 15 commits with correct format
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 20 min
 - 🔗 **Depends on:** All features committed
@@ -661,7 +661,7 @@
 
 ---
 
-### DEL-3 — Final pre-demo checklist — run through RULES.md checklist
+- [ ] ### DEL-3 — Final pre-demo checklist — run through RULES.md checklist
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 30 min
 - 🔗 **Depends on:** DEL-2
@@ -677,7 +677,7 @@
 
 ---
 
-### DEL-4 — Build the presentation (10 slides, mandatory structure)
+- [ ] ### DEL-4 — Build the presentation (10 slides, mandatory structure)
 - 🔴 **Priority:** Critical
 - ⏱ **Estimate:** 90 min
 - 🔗 **Depends on:** All features working
