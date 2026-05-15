@@ -227,7 +227,21 @@ If the user has no domains yet, the dashboard must show:
 ## Agent Output — What Was Generated
 > *(Fill this in after the agent runs)*
 
+- Implemented `DashboardController::index()` with all stats computation
+- Used `withCount()` for single-query domain stats (zero N+1)
+- Built `dashboard.blade.php` with Tailwind CSS:
+  - 4 stat cards (total, mastered, in progress, to review)
+  - Global progress bar with mastery percentage
+  - Highlights section (best domain, most-to-review, total questions)
+  - Per-domain progress list with inline progress bars
+  - Empty state with "Créer mon premier domaine" CTA
+- Verified combined filter already works in `ConceptController::index()`
+
 ---
 
 ## What I Changed Manually
 > *(Fill this in after the agent runs — what you edited and why)*
+
+- Replaced stub `DashboardController` with full implementation using `withCount()` for all status counts
+- Replaced placeholder `dashboard.blade.php` with full dashboard UI using Tailwind CSS
+- Verified `scopeFilter` in Concept model handles combined status + difficulty filters correctly
